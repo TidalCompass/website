@@ -47,14 +47,12 @@ ul.plain{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:16px}
 ul.plain b{display:block;font-size:19px}
 /* beaches */
 .navy{background:var(--navy);color:#fff}
-.map{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
-#dots{width:100%;height:auto;max-height:680px;display:block}
-#dots circle{fill:var(--stream)}
-#dots circle.on{fill:var(--y);stroke:#fff;stroke-width:1.5}
-#dots.some circle:not(.on){opacity:.3}
+.map{position:relative;margin:36px 0 40px}.map img{width:100%;height:auto;display:block;border-radius:clamp(14px,2.2vw,26px)}
+.map b{position:absolute;transform:translate(-50%,-50%);color:var(--navy);font-size:clamp(14px,2.4vw,30px);line-height:1}.map .w{color:#fff;transform:translateY(-50%)}
+.look{max-width:560px}.look label{margin-bottom:8px}
 label{font-weight:700;display:block}
 input{width:100%;min-height:52px;border:1.5px solid #20243F55;border-radius:26px;padding:0 20px;font-family:inherit;font-size:17px;background:#fff;color:var(--ink)}
-#found{margin-top:14px;min-height:7.2em;font-size:17px}
+#found{margin-top:14px;min-height:3.6em;font-size:17px}
 /* coach + kit */
 .feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,6vw,88px);align-items:center}
 .feature.kit{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);background:var(--stream)}

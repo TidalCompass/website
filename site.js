@@ -11,14 +11,9 @@ const tideLine = (a, b) => { let d = ""; for (let x = a; x <= b; x += 4) d += (d
 const phone = matchMedia("(max-width:760px)"), drawLine = () => { $("line").setAttribute("viewBox", phone.matches ? "290 0 870 190" : "0 0 1160 190"); $("line").innerHTML = phone.matches ? `<path d="${tideLine(290, 1160)}" stroke="#9FE4FF"/>` : `<path d="${tideLine(0, 290)}" stroke="#12459C"/><path d="${tideLine(290, 1160)}" stroke="#9FE4FF"/>`; };
 phone.addEventListener("change", drawLine); drawLine();
 
-const B = window.BEACHES || [], svg = $("dots"), NS = "http://www.w3.org/2000/svg", K = Math.cos(54.8 * Math.PI / 180) * 60;
-const X = o => (o + 10.8) * K + 8, Y = a => (61 - a) * 60 + 8;
-const dots = B.map(([n, a, o]) => { const c = document.createElementNS(NS, "circle"); c.setAttribute("cx", X(o).toFixed(1)); c.setAttribute("cy", Y(a).toFixed(1)); c.setAttribute("r", 4); const t = document.createElementNS(NS, "title"); t.textContent = n; c.append(t); svg.append(c); return c; });
-$("count").textContent = B.length;
+const B = window.BEACHES || [];
 const plain = s => s.normalize("NFD").replace(/[\u0300-\u036f'’.]/g, "").toLowerCase().replace(/-/g, " ");
 const find = () => { const q = plain($("q").value.trim()), hit = q ? B.map((b, i) => plain(b[0]).includes(q) ? i : -1).filter(i => i >= 0) : [];
-  svg.classList.toggle("some", hit.length > 0);
-  dots.forEach((d, i) => { const on = hit.includes(i); d.classList.toggle("on", on); d.setAttribute("r", on ? 7 : 4); });
   $("found").textContent = !q ? "" : !hit.length ? "Not yet. Email us its name and we'll look at adding it." : hit.length === 1 ? "Yes: " + B[hit[0]][0] + "." : hit.length + " beaches: " + hit.slice(0, 6).map(i => B[i][0].split(",")[0]).join(", ") + (hit.length > 6 ? " and " + (hit.length - 6) + " more." : "."); };
 $("q").addEventListener("input", find); find();
 
