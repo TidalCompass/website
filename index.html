@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>3D Beach Forecast by Tidal Compass</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Tide, tidal streams, wind and swell in one 3D view of your beach. Coming soon to iPhone.">
+<link rel="canonical" href="https://tidalcompass.com/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Tidal Compass">
+<meta property="og:title" content="3D Beach Forecast by Tidal Compass"><meta property="og:description" content="Tide, tidal streams, wind and swell in one 3D view of your beach. Coming soon to iPhone.">
+<meta property="og:url" content="https://tidalcompass.com/"><meta property="og:image" content="https://tidalcompass.com/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FFD700">
+<link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="name" href="./">Tidal Compass</a>
+  <nav aria-label="Main"><a href="#forecast">The forecast</a><a href="#beaches">Beaches</a><a href="#coaches">Coaches and kit</a><a href="support.html">Support</a></nav>
+  <a class="btn" href="#join">Tell me when it's out</a>
+</header>
+
+<main id="home">
+  <section class="band hero">
+    <div class="say">
+      <h1>3D Beach Forecast</h1>
+      <p>Tide, tidal streams, wind and swell in one 3D view of your beach, so you can see at a glance how they work together and what the sea will be doing.</p>
+      <a class="btn" href="#join">Tell me when it's out</a>
+      <small>Coming soon to iPhone.</small>
+    </div>
+    <div class="phone"><video id="film" src="app.mp4" poster="app.jpg" muted loop playsinline autoplay aria-label="The app showing Deal at 13:00 on Saturday 26 December: wind, swell, tidal streams and tide moving on the sea, seen from the beach"></video></div>
+  </section>
+
+  <section class="band sea" id="forecast">
+    <h2>The view from the beach</h2>
+    <p>The sea is at the top and the sand at your feet. Tidal streams, wind and swell each point the way they're going, and the tide runs along the bottom. Each keeps its own colour everywhere in the app.</p>
+    <div class="four">
+      <div class="s"><svg viewBox="0 0 92 92" aria-hidden="true"><path d="M4 46C24 41 44 40 58 40L50 24 90 46 50 68l8-16C44 52 24 51 4 46z" fill="#2B78AC"/></svg><h3>Tidal streams</h3><p>Which way the sea is flowing along the beach, and when it goes slack and turns.</p></div>
+      <div class="w"><svg viewBox="0 0 92 92" aria-hidden="true"><path d="M6 14L52 27 24 58z" fill="#FFD700" stroke="#20243F" stroke-width="3" stroke-linejoin="round"/><circle cx="53" cy="55" r="30" fill="#FFD700" stroke="#20243F" stroke-width="3"/><text x="53" y="52" text-anchor="middle" font-size="14" font-weight="700" fill="#20243F">18-31</text><text x="53" y="69" text-anchor="middle" font-size="14" fill="#20243F">kn</text></svg><h3>Wind</h3><p>Its direction, its speed and its gusts, in knots.</p></div>
+      <div class="v"><svg viewBox="0 0 92 92" aria-hidden="true"><path d="M4 52L40 28v50z" fill="#0C285A" stroke="#fff" stroke-width="3" stroke-linejoin="round"/><circle cx="56" cy="52" r="30" fill="#0C285A" stroke="#fff" stroke-width="3"/><text x="56" y="49" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">&lt;6ft</text><text x="56" y="66" text-anchor="middle" font-size="14" fill="#fff">@6s</text></svg><h3>Swell</h3><p>The largest waves you're likely to meet, and the seconds between them.</p></div>
+      <div class="t"><svg viewBox="0 0 92 92" aria-hidden="true"><path d="M4 58C18 58 20 26 34 26S50 66 64 66 78 34 88 34" fill="none" stroke="#12459C" stroke-width="5" stroke-linecap="round"/><circle cx="43" cy="40" r="7" fill="#20243F"/></svg><h3>Tide</h3><p>Rising or falling, how long until it turns, and how far the sea still has to go.</p></div>
+    </div>
+  </section>
+
+  <section class="band sandy pair">
+    <div>
+      <h2>Know what to look out for</h2>
+      <p>Choose your activity and time. Risk Awareness lists the warnings that matter for it, most serious first, and the window that day when the risk is lowest.</p>
+      <p>It covers swimming, paddleboarding, kayaking, sailing, diving, boating, walking, fishing and surfing.</p>
+    </div>
+    <div class="shot"><img width="716" height="752" src="risk.jpg" alt="Risk Awareness in the app for swimming at 13:00: one warning about waves up to 6ft, and notes on offshore wind, a strong stream and cold water" loading="lazy"></div>
+  </section>
+
+  <section class="band warn pair">
+    <img width="780" height="1327" src="warning.jpg" alt="Red warning screen in the app: Warning, Rising Tide. There is a risk that you can get cut off" loading="lazy">
+    <div>
+      <h2>Red screens for the big hazards</h2>
+      <ul class="plain">
+        <li><b>Rising Tide</b>When the tide is coming in at a bay or cliffs where people can get cut off.</li>
+        <li><b>Water Quality</b>When official data reports sewage released near the beach.</li>
+        <li><b>Flood Tide</b>When weather and a high tide could push the sea over the shore.</li>
+      </ul>
+      <p>They can miss places and events, so always look at the sea yourself.</p>
+    </div>
+  </section>
+
+  <section class="band navy pair map" id="beaches">
+    <div>
+      <h2><span id="count">426</span> beaches so far</h2>
+      <p>All around the UK, Ireland, the Isle of Man and the Channel Islands. Each has its own map and its own forecast. Find the closest, or star your favourites. Where our sources don't agree on the tidal stream times, the app says so.</p>
+      <label for="q" style="margin:30px 0 8px">Is yours on it?</label>
+      <input id="q" type="search" placeholder="Beach, town or county" autocomplete="off">
+      <p id="found" aria-live="polite"></p>
+    </div>
+    <svg id="dots" viewBox="0 0 451 726" role="img" aria-label="Map of the beaches in the app, one dot each, tracing the coast of Britain and Ireland"></svg>
+  </section>
+
+  <section class="band feature" id="coaches">
+    <div class="phone"><video class="film" src="coach.mp4" poster="coach.jpg" muted loop playsinline preload="none" aria-label="Coach Finder in use: a search for Bamburgh finds NE Surf, and their page opens with photos, their story, reviews and a map"></video></div>
+    <div>
+      <h2>Find a coach near your beach</h2>
+      <p>Want to learn, improve, or go out with someone who knows that stretch of sea? Coach Finder lists independent coaches, clubs and schools, closest first.</p>
+      <ul class="plain">
+        <li><b>By activity</b>Swimming, paddleboarding, kayaking, sailing, diving or surfing.</li>
+        <li><b>By place</b>Around the beach you're looking at, around you, or anywhere on the coast.</li>
+        <li><b>On their own page</b>What they do, where they teach, and a link to their website.</li>
+      </ul>
+      <p class="eg">In the film: NE Surf, a surf school in Bamburgh, Northumberland.</p>
+    </div>
+  </section>
+
+  <section class="band feature kit" id="kit">
+    <div>
+      <h2>Kit for your next day at the beach</h2>
+      <p>Goggles, wetsuits, boards, buoyancy aids, beach tents. Choose your activity in the Kit Store and see the brands that make what you need.</p>
+      <ul class="plain">
+        <li><b>Sorted by what they're known for</b>Goggles with goggles, wetsuits with wetsuits.</li>
+        <li><b>A page for each brand</b>Its story, a guide to its prices, and kit from its range.</li>
+        <li><b>Straight to their shop</b>You buy from the brand itself, on its own website.</li>
+      </ul>
+      <p class="eg">In the film: Thurso Surf, who make paddleboards and surfboards.</p>
+    </div>
+    <div class="phone"><video class="film" src="kit.mp4" poster="kit.jpg" muted loop playsinline preload="none" aria-label="Kit Store in use: Thurso Surf's page opens from the paddleboarding list, with photos, their story, and boards from their shop"></video></div>
+  </section>
+
+  <section class="about">
+    <img width="640" height="800" src="william.jpg" alt="William Thomson on the beach below white chalk cliffs" loading="lazy">
+    <div>
+      <h2>Designed by William Thomson</h2>
+      <p>William Thomson FRGS, dubbed "The Prince of Tides" by The Telegraph, is the author of the bestselling <i>The Book of Tides</i>. He is a swimmer, sailor, surfer, paddleboarder, wakeboarder and rescue diver.</p>
+      <p>Until now, to know what the sea was going to do, you had to open several apps: one for the tide, one for tidal streams, one for wind, one for swell. Then you had to work out in your head how they combine. William designed 3D Beach Forecast to do that for you.</p>
+    </div>
+  </section>
+
+  <section class="band">
+    <h2>What it costs</h2>
+    <div class="cost">
+      <div class="now"><h3>Now is free</h3><p>Download the app and see what the sea is doing right now, at every beach.</p></div>
+      <div class="ahead"><h3>The next 5 days, with a subscription</h3><p>See what the sea will be doing, from the next hour to five days ahead, and plan around it.</p></div>
+      <svg id="line" viewBox="0 0 1160 190" preserveAspectRatio="none" aria-hidden="true"></svg>
+      <ol id="days" aria-hidden="true"><li>Now</li><li>Day 1</li><li>Day 2</li><li>Day 3</li><li>Day 4</li><li>Day 5</li></ol>
+    </div>
+  </section>
+
+  <section class="band join pair" id="join">
+    <div>
+      <h2>Tell me when it's on the App Store</h2>
+      <p>Leave your email and we'll send you one email when it's ready to download.</p>
+    </div>
+    <form id="form" novalidate>
+      <label for="email">Your email</label>
+      <div class="row"><input id="email" type="email" autocomplete="email" inputmode="email" maxlength="200" aria-describedby="msg use"><button class="btn" id="send">Tell me</button></div>
+      <p id="msg" role="status"></p>
+      <p id="use">That's all we'll use your email for, and we'll delete it afterwards. To come off the list, email <a href="mailto:enquiries@tidalcompass.com">enquiries@tidalcompass.com</a>.</p>
+    </form>
+  </section>
+
+  <section class="band guide">
+    <h2>A guide, not a guarantee</h2>
+    <p>Forecasts can be wrong, and they don't see everything at your beach. Always look at the sea yourself, check the official tide tables, and stay within your limits. The app describes the conditions; it never recommends doing something or not doing it, because what's easy for one person can be hard for another.</p>
+    <p><b>In an emergency</b> in the UK or Ireland, call 999 or 112 and ask for the Coastguard.</p>
+  </section>
+</main>
+
+<footer>
+  <nav aria-label="Footer"><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="data.html">Data sources</a><a href="mailto:enquiries@tidalcompass.com">enquiries@tidalcompass.com</a></nav>
+  <p>The film and Risk Awareness screen show the app's forecast for Deal, Kent, on 26 December 2026, made two days before. The red screen shows Dover on 24 December. NE Surf and Thurso Surf appear with their permission, and the photos and logo in those two films are theirs.</p>
+  <p>Tidal Compass Ltd. Registered in England and Wales, company number 08305003. Registered office: 32 The Beach, Walmer, Kent CT14 7HN.</p>
+</footer>
+<script src="beaches.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
