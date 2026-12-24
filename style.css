@@ -37,7 +37,7 @@ header .btn{min-height:44px;padding:0 20px;font-size:16px}
 .four p{margin-top:8px;font-size:16px}
 .four .s{background:var(--stream)}.four .w{background:var(--y)}.four .v{background:var(--navy);color:#fff}.four .t{background:#fff}
 /* sections with a screen */
-.sandy{background:var(--sand)}
+.green{background:#8FDDB8}
 .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,6vw,88px);align-items:center}
 .pair p{margin-top:18px;font-size:18px}
 .shot{border-radius:26px;overflow:hidden;background:#fff;padding:26px 24px;max-width:480px;width:100%;justify-self:center}
