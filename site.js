@@ -6,11 +6,6 @@ if (still) { film.removeAttribute("autoplay"); film.pause(); }
 const seen = new IntersectionObserver(l => l.forEach(e => e.isIntersecting ? e.target.play().catch(() => {}) : e.target.pause()), { threshold: .25 });
 for (const v of document.querySelectorAll("video")) { if (still) v.controls = true; else seen.observe(v); }
 
-// Five days of tide: about two highs a day, the part before "now" in navy on white, the forecast in light blue.
-const tideLine = (a, b) => { let d = ""; for (let x = a; x <= b; x += 4) d += (d ? "L" : "M") + x + " " + (95 - Math.cos((x - 60) / 174 * 1.93 * 2 * Math.PI) * (58 + 14 * Math.sin(x / 260))).toFixed(1); return d; };
-const phone = matchMedia("(max-width:760px)"), drawLine = () => { $("line").setAttribute("viewBox", phone.matches ? "290 0 870 190" : "0 0 1160 190"); $("line").innerHTML = phone.matches ? `<path d="${tideLine(290, 1160)}" stroke="#9FE4FF"/>` : `<path d="${tideLine(0, 290)}" stroke="#12459C"/><path d="${tideLine(290, 1160)}" stroke="#9FE4FF"/>`; };
-phone.addEventListener("change", drawLine); drawLine();
-
 const B = window.BEACHES || [];
 const plain = s => s.normalize("NFD").replace(/[\u0300-\u036f'’.]/g, "").toLowerCase().replace(/-/g, " ");
 const find = () => { const q = plain($("q").value.trim()), hit = q ? B.map((b, i) => plain(b[0]).includes(q) ? i : -1).filter(i => i >= 0) : [];

@@ -64,13 +64,6 @@ input{width:100%;min-height:52px;border:1.5px solid #20243F55;border-radius:26px
 .about img{width:100%;height:100%;min-height:420px;max-height:680px;object-fit:cover;object-position:50% 25%}
 .about div{padding:clamp(40px,6vw,88px) max(24px,calc((100vw - 1160px)/2)) clamp(40px,6vw,88px) clamp(24px,5vw,72px);align-self:center}
 .about p{margin-top:18px;font-size:18px}
-/* cost + sign up */
-.cost{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);margin-top:32px;border-radius:28px;overflow:hidden;background:linear-gradient(90deg,#fff 25%,var(--navy) 25%)}
-.cost div{padding:32px 32px 0}.cost .ahead{color:#fff}.cost p{margin-top:10px}
-#line{grid-column:1/-1;width:100%;height:170px;display:block}
-#line path{fill:none;stroke-width:5;vector-effect:non-scaling-stroke}
-#days{grid-column:1/-1;list-style:none;margin:0;padding:0 0 22px;display:flex;font-weight:600;color:var(--stream);font-size:15px}
-#days li{width:15%;text-align:center}#days li:first-child{width:25%;color:var(--ink)}
 .join{background:var(--sand)}
 form .row{display:flex;gap:12px;margin-top:8px}
 form .btn{flex:none}
@@ -98,5 +91,4 @@ footer p{max-width:80ch;margin-top:8px}
  .four div{padding:18px 16px 20px}.four svg{width:76px;height:76px}
  header{gap:12px}
 }
-@media(max-width:760px){.cost{background:none;border-radius:0;gap:0;grid-template-columns:minmax(0,1fr)}.cost div{padding:26px 24px}.cost .now{background:#fff;border-radius:26px 26px 0 0}.cost .ahead{background:var(--navy);padding-bottom:6px}#line{height:110px;background:var(--navy)}#days{background:var(--navy);border-radius:0 0 26px 26px;font-size:13px}#days li{width:auto;flex:1}#days li:first-child{display:none}}
 @media(max-width:430px){.four p{font-size:15px}form .row{flex-direction:column}form .btn{width:100%}}
