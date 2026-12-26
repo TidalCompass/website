@@ -28,6 +28,8 @@ header .btn{min-height:44px;padding:0 20px;font-size:16px}
 .phone{border:11px solid var(--ink);border-radius:54px;overflow:hidden;background:var(--y);box-shadow:0 0 0 2px #3c4166,0 26px 50px #20243f4d}
 .phone img,.phone video{width:100%;height:auto;aspect-ratio:390/844;object-fit:cover}
 .hero .phone{width:min(100%,370px);justify-self:center;margin-bottom:-84px}
+.hero .by{font-size:clamp(20px,2vw,26px);font-weight:700;margin:10px 0 0}
+.later{font-weight:700;font-size:17px;margin:0 0 10px}
 /* the sea */
 .sea{background:linear-gradient(#2B78AC,#2F8DB4 45%,#5CC3BE 82%,#BDEBE0 96%,#fff);color:#fff;position:relative;z-index:1}
 .sea>p{font-size:19px;margin:18px 0 40px;max-width:36em}
