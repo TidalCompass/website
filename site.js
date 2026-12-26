@@ -8,8 +8,11 @@ for (const v of document.querySelectorAll("video")) { if (still) v.controls = tr
 
 const B = window.BEACHES || [];
 const plain = s => s.normalize("NFD").replace(/[\u0300-\u036f'’.]/g, "").toLowerCase().replace(/-/g, " ");
-const find = () => { const q = plain($("q").value.trim()), hit = q ? B.map((b, i) => plain(b[0]).includes(q) ? i : -1).filter(i => i >= 0) : [];
-  $("found").textContent = !q ? "" : !hit.length ? "Not yet. Email us its name and we'll look at adding it." : hit.length === 1 ? "Yes: " + B[hit[0]][0] + "." : hit.length + " beaches: " + hit.slice(0, 6).map(i => B[i][0].split(",")[0]).join(", ") + (hit.length > 6 ? " and " + (hit.length - 6) + " more." : "."); };
+// The first version covers England, Scotland and Wales; every other beach on the list is for later.
+const FIRST = B.map(b => /, UK$/.test(b[0]) && !/County (Antrim|Down|Londonderry),/.test(b[0]));
+const find = () => { const q = plain($("q").value.trim()), hit = q ? B.map((b, i) => plain(b[0]).includes(q) ? i : -1).filter(i => i >= 0) : [], now = hit.filter(i => FIRST[i]), later = hit.length - now.length;
+  const list = l => l.length === 1 ? B[l[0]][0] : l.length + " beaches: " + l.slice(0, 6).map(i => B[i][0].split(",")[0]).join(", ") + (l.length > 6 ? " and " + (l.length - 6) + " more" : "");
+  $("found").textContent = !q ? "" : !hit.length ? "Not yet. Email us its name and we'll look at adding it." : now.length ? (now.length === 1 ? "Yes: " : "") + list(now) + "." + (later ? " " + later + " more coming later." : "") : "Coming later: " + list(hit).replace(/^\d+ beaches: /, "") + "."; };
 $("q").addEventListener("input", find); find();
 
 // Launch list: the same private list as the box in the web app. It only sends from the real website, never from a preview.
