@@ -145,3 +145,4 @@ header nav a[aria-current]{text-decoration:underline;text-decoration-thickness:3
 .join .buy{justify-self:start}
 @media(max-width:1000px){header nav{display:flex;gap:20px}.five-up{grid-template-columns:repeat(2,minmax(0,1fr))}.cards{grid-template-columns:minmax(0,1fr)}.about-me .cols{grid-template-columns:minmax(0,1fr)}.reviews .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.me{grid-template-columns:minmax(0,1fr)}.portrait{width:min(80%,340px)}.card{grid-template-columns:minmax(0,1fr);padding:24px}.card .phone{width:min(60%,220px);justify-self:center}.reviews .grid{grid-template-columns:minmax(0,1fr)}header .btn{display:none}}
+.shot.y{background:var(--y)}
