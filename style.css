@@ -179,3 +179,9 @@ header nav a[aria-current]{text-decoration:underline;text-decoration-thickness:3
 .hero .beach{position:relative;overflow:hidden;min-height:calc(min(46vw,640px) * 1.08)}
 .hero .beach video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 @media(max-width:760px){.hero{padding:0 20px 48px;grid-template-columns:minmax(0,1fr);gap:0}.hero .beach{order:-1;margin:0 -20px;min-height:0;aspect-ratio:1/1.08}.hero .say{padding:28px 0 0}}
+/* navy header (31 Dec 2026) */
+header{background:var(--navy);color:var(--stream)}
+header .name,header nav a{color:var(--stream)}
+header nav a:hover{color:#fff}
+header .btn{background:var(--y);color:var(--navy)}
+header .btn:hover{background:#fff}
