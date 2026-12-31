@@ -185,3 +185,11 @@ header .name,header nav a{color:var(--stream)}
 header nav a:hover{color:#fff}
 header .btn{background:var(--y);color:var(--navy)}
 header .btn:hover{background:#fff}
+/* who it's for */
+.who{background:var(--stream);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:center;position:relative;z-index:1}
+.who-say p{margin-top:16px;font-size:18px}
+.acts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:22px 14px}
+.acts li{display:flex;flex-direction:column;align-items:center;gap:9px;text-align:center;font-weight:700;font-size:15px;line-height:1.2}
+.ai{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--navy)}
+.ai svg{width:34px;height:34px;fill:none;stroke:var(--stream);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:760px){.who{grid-template-columns:minmax(0,1fr)}.acts{grid-template-columns:repeat(3,minmax(0,1fr))}}
