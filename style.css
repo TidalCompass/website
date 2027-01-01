@@ -193,3 +193,14 @@ header .btn:hover{background:#fff}
 .ai{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--navy)}
 .ai svg{width:34px;height:34px;fill:none;stroke:var(--stream);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 @media(max-width:760px){.who{grid-template-columns:minmax(0,1fr)}.acts{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* sewage / water quality strip */
+.wq{background:#1F6FA3;color:#fff;align-items:center}
+.wq>div>p{margin-top:18px;font-size:18px}
+.wq dl{margin:10px 0 0}
+.wq dt{font-weight:800;font-size:19px;margin-top:18px}.wq dd{margin:3px 0 0;font-size:17px;line-height:1.45;color:#ffffffe6}
+.wq .note{font-size:15px;color:#ffffffcc;margin-top:22px}
+.wqcard{justify-self:center;width:min(100%,400px);background:#fff;color:var(--ink);border-radius:28px;padding:36px 32px;display:grid;justify-items:center;gap:26px;box-shadow:0 24px 48px #0c285a55}
+.wqcard .tube{width:150px;height:150px;fill:none;stroke:#20243F;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
+.wqcard .tube .fill{fill:#8B6A3E;stroke:none}.wqcard .tube .hole{fill:#fff;stroke:none}
+.wqcard ul{list-style:none;margin:0;padding:0;display:grid;gap:12px;width:100%}
+.wqcard li{background:#E4F6FF;border-radius:16px;padding:14px 18px;font-size:15px}.wqcard li b{display:block;font-size:18px}
